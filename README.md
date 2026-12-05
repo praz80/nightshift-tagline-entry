@@ -15,7 +15,8 @@ character and word counts instead of writing.
 
 > Nightshift counts every x402 agent payment on-chain — and corrects its numbers in public.
 
-89 characters, 13 words (whitespace split), written to the file with
+89 characters, 14 words by whitespace split (the standalone em dash
+counts as one token), written to the file with
 no trailing newline so the artifact is exactly the line itself.
 
 ## How it maps to the judge's criteria
@@ -32,8 +33,9 @@ five things, most important first:
 3. **The honesty angle.** "corrects its numbers in public" — the line
    sells trust: the numbers are not just published, they are visibly
    corrected when wrong.
-4. **Under fifteen words, speakable in one breath.** Thirteen words,
-   one clause plus one short parallel clause; no stumbling points.
+4. **Under fifteen words, speakable in one breath.** Fourteen words
+   by whitespace split, one clause plus one short parallel clause;
+   no stumbling points.
 5. **A phrase worth repeating.** The counts/corrects parallel gives
    the line its rhythm — measure everything, then own the mistakes —
    with no buzzwords ("revolutionary", "next generation") anywhere.

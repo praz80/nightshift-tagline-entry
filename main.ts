@@ -25,7 +25,8 @@ const OUTPUT_PATH = "/output/entry.txt";
 const MAX_CHARS = 100;
 const MAX_WORDS = 15;
 
-// The tagline (13 words by whitespace split). It names Nightshift and
+// The tagline (14 tokens by whitespace split — the standalone em dash
+// counts as one). It names Nightshift and
 // the real x402 agent-payments economy it counts on-chain, makes the
 // concrete claim that Nightshift counts every such payment, and carries
 // the honesty angle: its numbers are corrected in public.
